@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch gieo rau theo vùng và loại rau — Trồng rau sạch tại nhà</title>
+<meta name="description" content="Chọn vùng khí hậu và loại rau để xem gợi ý thời điểm gieo, lượng nắng cần và ngày thu hoạch tham khảo.">
+<link rel="canonical" href="https://sunlit.click/cong-cu/lich-gieo-rau/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1934454305970765" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+<p class="site-name"><a href="../../"><svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true" style="vertical-align:-4px;margin-right:.35rem"><path d="M32 8C18 20 14 32 16 44c2 9 8 12 16 12s14-3 16-12c2-12-2-24-16-36z" fill="#fff"/><path d="M32 16v34M32 30l-8 6M32 30l8 6M32 40l-7 5M32 40l7 5" stroke="#4d7c0f" stroke-width="2" stroke-linecap="round" fill="none"/></svg>Trồng rau sạch tại nhà</a></p>
+<nav>
+<a href="../../">Trang chủ</a>
+<a href="../../rau-cho-nguoi-moi/">Rau cho người mới</a>
+<a href="../../dat-va-phan-bon/">Đất và phân bón hữu cơ</a>
+<a href="../../tuoi-nuoc-va-cham-soc/">Tưới nước và chăm sóc</a>
+<a href="../../phong-sau-benh-huu-co/">Phòng sâu bệnh hữu cơ</a>
+<a href="../../gioi-thieu/">Giới thiệu</a>
+<a href="../../lien-he/">Liên hệ</a>
+</nav>
+</header>
+<main>
+<main class="ctg">
+<style>
+.ctg{max-width:46rem;margin:0 auto;padding:1rem;line-height:1.65;color:inherit}
+.ctg h1{line-height:1.25}
+.ctg fieldset{border:1px solid #b9c4b4;border-radius:.6rem;margin:1rem 0;padding:1rem}
+.ctg legend{font-weight:700;padding:0 .4rem}
+.ctg label{display:block;font-weight:600;margin:.7rem 0 .25rem}
+.ctg input,.ctg select{box-sizing:border-box;width:100%;max-width:24rem;padding:.65rem .7rem;font:inherit;border:1px solid #8a9784;border-radius:.45rem;background:#fff;color:#17210f}
+.ctg .ctg-hang{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.8rem}
+.ctg button{font:inherit;font-weight:700;padding:.7rem 1.2rem;border:0;border-radius:.5rem;background:#2e6b30;color:#fff;cursor:pointer;margin-top:1rem}
+.ctg button:focus-visible,.ctg input:focus-visible,.ctg select:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+.ctg .ctg-ket-qua{border:2px solid #2e6b30;border-radius:.6rem;padding:1rem;margin:1rem 0;background:#f3f8f0;color:#17210f}
+.ctg .ctg-loi{border:2px solid #b3261e;border-radius:.6rem;padding:1rem;margin:1rem 0;background:#fdf1f0;color:#5f1410}
+.ctg table{border-collapse:collapse;width:100%;margin:.8rem 0;font-size:.96rem}
+.ctg th,.ctg td{border:1px solid #b9c4b4;padding:.5rem .6rem;text-align:left;vertical-align:top}
+.ctg th{background:#e7f0e2;color:#17210f}
+.ctg .ctg-bang-cuon{overflow-x:auto}
+.ctg .ctg-nho{font-size:.92rem}
+@media (prefers-color-scheme:dark){
+ .ctg .ctg-ket-qua{background:#1d2b1a;color:#eef5e9}
+ .ctg .ctg-loi{background:#3a1714;color:#ffe9e6}
+ .ctg th{background:#2a3d26;color:#eef5e9}
+}
+</style>
+
+<h1>Công cụ gợi ý lịch gieo rau theo vùng khí hậu</h1>
+<p>Chọn vùng bạn đang ở (miền Bắc, miền Trung hoặc miền Nam) và loại rau định trồng. Công cụ trả về gợi ý thời điểm gieo, lượng nắng cần, độ sâu chậu tham khảo và khoảng ngày thu hoạch lần đầu. Nếu bạn nhập thêm ngày gieo dự kiến, công cụ cộng khoảng ngày thu hoạch vào ngày đó để bạn dễ ghi vào lịch.</p>
+<p class="ctg-nho"><strong>Nguồn dữ liệu và ngày kiểm chứng:</strong> số liệu tổng hợp từ <a href="/rau-cho-nguoi-moi/5-loai-rau-de-trong-nhat-cho-nguoi-moi/">5 loại rau dễ trồng nhất cho người mới bắt đầu</a>, <a href="/rau-cho-nguoi-moi/trong-rau-thom-tren-ban-cong/">Trồng rau thơm trên ban công: húng quế, bạc hà, hành lá và ngò rí</a>, <a href="/rau-cho-nguoi-moi/gieo-hat-rau-lan-dau/">Gieo hạt rau lần đầu: ngâm ủ đúng cách, gieo đúng độ sâu, giữ ẩm đều</a>, <a href="/tuoi-nuoc-va-cham-soc/tia-cay-lam-gian-va-thu-hoach-rau-leo/">Tỉa cây, làm giàn và thu hoạch rau leo đúng lúc</a>, <a href="/rau-cho-nguoi-moi/chon-chau-va-thung-xop-trong-rau/">Chọn chậu và thùng xốp trồng rau: đủ sâu, thoát nước tốt, kê cao khỏi sàn</a> và <a href="/tuoi-nuoc-va-cham-soc/thoat-nuoc-va-che-mua-cho-rau-mua-mua/">Thoát nước và che mưa cho rau mùa mưa</a>. Mỗi bài đều ghi nguồn tham khảo ở cuối bài. Kiểm chứng lại để đưa vào công cụ ngày 30/12/2026.</p>
+<p><strong>Giới hạn quan trọng, đọc trước khi dùng:</strong> các bài nguồn chỉ nêu lịch riêng theo vùng cho một số ít trường hợp — mồng tơi ở miền Bắc, ngò rí ở miền Bắc và miền Nam, rau thơm ở miền Nam, rau muống và rau dền vào mùa hè ở cả ba miền. Ngoài các trường hợp đó, bài nguồn không có lịch gieo chi tiết theo từng miền, nhất là miền Trung. Khi ấy công cụ trình bày gợi ý theo mùa và lượng nắng chung, và ghi rõ là chưa có dữ liệu vùng riêng, thay vì bịa ra một lịch tháng chi tiết không có nguồn. Mọi mốc ngày thu hoạch đều là khoảng tham khảo, thay đổi theo mùa, nắng và cách chăm sóc; bao bì hạt giống của giống bạn mua vẫn là căn cứ đầu tiên cho thời vụ tại chỗ.</p>
+
+<form id="ctg-form" novalidate>
+  <fieldset>
+    <legend>Vùng và loại rau</legend>
+    <div class="ctg-hang">
+      <div>
+        <label for="ctg-vung">Vùng khí hậu nơi bạn trồng</label>
+        <select id="ctg-vung" name="vung">
+          <option value="bac" selected>Miền Bắc</option>
+          <option value="trung">Miền Trung</option>
+          <option value="nam">Miền Nam</option>
+        </select>
+      </div>
+      <div>
+        <label for="ctg-rau">Loại rau</label>
+        <select id="ctg-rau" name="rau">
+          <optgroup label="Rau ăn lá và rau leo">
+            <option value="rau-muong" selected>Rau muống</option>
+            <option value="rau-den">Rau dền</option>
+            <option value="mong-toi">Mồng tơi</option>
+            <option value="cai-ngot">Cải ngọt</option>
+            <option value="dau-cove">Đậu cove</option>
+            <option value="dau-dua">Đậu đũa</option>
+          </optgroup>
+          <optgroup label="Rau thơm và gia vị">
+            <option value="hanh-la">Hành lá</option>
+            <option value="hung-que">Húng quế</option>
+            <option value="bac-ha">Bạc hà</option>
+            <option value="ngo-ri">Ngò rí (rau mùi)</option>
+            <option value="thi-la">Thì là</option>
+            <option value="tia-to">Tía tô</option>
+            <option value="kinh-gioi">Kinh giới</option>
+            <option value="rau-ram">Rau răm</option>
+            <option value="diep-ca">Diếp cá</option>
+            <option value="hung-lui">Húng lủi</option>
+          </optgroup>
+        </select>
+      </div>
+    </div>
+    <div class="ctg-hang">
+      <div>
+        <label for="ctg-ngay">Ngày gieo hoặc trồng dự kiến (không bắt buộc)</label>
+        <input id="ctg-ngay" name="ngay" type="date">
+      </div>
+      <div>
+        <label for="ctg-nang">Nắng chiếu thẳng ở chỗ đặt chậu (giờ mỗi ngày, không bắt buộc)</label>
+        <input id="ctg-nang" name="nang" type="number" inputmode="decimal" min="0" max="14" step="any" placeholder="Ví dụ: 4">
+      </div>
+    </div>
+    <p class="ctg-nho">Chưa biết chỗ đặt chậu nắng mấy giờ? Hãy theo dõi nắng di chuyển trên ban công trong trọn một ngày, ghi giờ nắng chiếu thẳng và giờ chuyển sang bóng râm, rồi mới xếp chỗ cho từng loại rau.</p>
+  </fieldset>
+  <button type="submit">Xem gợi ý gieo trồng</button>
+</form>
+
+<div id="ctg-thong-bao" aria-live="polite"></div>
+
+<h2>Bảng tra nhanh không cần chọn</h2>
+<p>Bảng dưới đây tóm tắt cùng dữ liệu công cụ dùng, để bạn đối chiếu nhanh hoặc đọc khi trình duyệt tắt JavaScript. Cột thu hoạch ghi khoảng ngày tham khảo từ khi gieo hoặc trồng; dấu gạch ngang nghĩa là bài nguồn không nêu mốc ngày cho loại đó, thường vì rau thơm được cắt ngọn ăn dần thay vì thu hoạch một lần.</p>
+<div class="ctg-bang-cuon">
+<table>
+  <thead>
+    <tr><th scope="col">Loại rau</th><th scope="col">Nắng cần</th><th scope="col">Chậu tham khảo</th><th scope="col">Thu hoạch lần đầu</th><th scope="col">Thời điểm gieo theo bài nguồn</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Rau muống</td><td>Ưa nắng; rau ăn lá nói chung khoảng 4–6 giờ nắng thẳng mỗi ngày</td><td>Sâu 15–20 cm</td><td>20–25 ngày; cắt chừa gốc, khoảng 10–12 ngày sau cắt đợt mới</td><td>Mùa hè trồng được ở cả ba miền, ít rủi ro; hạt giống trong bài ghi trồng quanh năm</td></tr>
+    <tr><td>Rau dền</td><td>Chịu nóng, đặt chậu nơi có nắng</td><td>Sâu 15 cm</td><td>25–30 ngày</td><td>Mùa hè trồng được ở cả ba miền, ít rủi ro</td></tr>
+    <tr><td>Mồng tơi</td><td>Ưa sáng và ưa ẩm</td><td>Sâu từ 20 cm trở lên, cần giàn leo</td><td>35–40 ngày; một bài khác ghi 30–40 ngày</td><td>Miền Bắc gieo tháng 3–5 để tránh rét; cây sinh trưởng tốt ở khoảng 25–35°C, dưới khoảng 15°C thì chậm lớn</td></tr>
+    <tr><td>Cải ngọt</td><td>Nắng sáng; ban công hướng đông hợp, nắng chiều gắt cần bóng râm nhẹ</td><td>Sâu 15–20 cm</td><td>30–40 ngày, khi cây cao 20–25 cm</td><td>Bài nguồn không nêu lịch theo miền; cải ngọt nằm trong nhóm rau hợp trồng mùa mưa</td></tr>
+    <tr><td>Đậu cove</td><td>Rau ăn quả cần ít nhất 6 giờ nắng đầy đủ mỗi ngày</td><td>Bài nguồn chưa nêu riêng cho đậu cove</td><td>45–55 ngày sau gieo; hái 2–3 lượt mỗi tuần, kéo dài 6–8 tuần</td><td>Bài nguồn không nêu lịch theo miền</td></tr>
+    <tr><td>Đậu đũa</td><td>Rau ăn quả cần ít nhất 6 giờ nắng đầy đủ mỗi ngày</td><td>Bài nguồn chưa nêu riêng cho đậu đũa</td><td>50–60 ngày sau gieo, hái khi quả còn non</td><td>Bài nguồn không nêu lịch theo miền</td></tr>
+    <tr><td>Hành lá</td><td>Chịu bóng một phần; ban công chỉ có 2–3 giờ nắng vẫn ưu tiên trồng được</td><td>Sâu 10–15 cm</td><td>20–25 ngày trồng từ củ, lá cao 25–30 cm</td><td>Bài nguồn không nêu lịch theo miền</td></tr>
+    <tr><td>Húng quế</td><td>Cần nhiều nắng hơn nhóm chịu bóng; hợp nóng nếu đủ nước</td><td>Chậu đường kính 15–20 cm cho một bụi</td><td>— Cắt ngọn ăn dần; ngắt ngọn lần đầu khi cây có 3–4 cặp lá thật</td><td>Miền Bắc mùa đông chịu lạnh kém; miền Nam rau thơm trồng gần như quanh năm</td></tr>
+    <tr><td>Bạc hà</td><td>Ưa nắng, không chịu úng; mùa nóng dễ cháy mép lá dưới nắng chiều</td><td>Chậu riêng vì thân ngầm lan nhanh</td><td>— Cắt ngọn ăn dần</td><td>Miền Nam rau thơm trồng gần như quanh năm; bài nguồn không nêu lịch miền Bắc, miền Trung</td></tr>
+    <tr><td>Ngò rí</td><td>Ưa mát; miền Nam để chậu nơi chỉ hứng nắng buổi sáng</td><td>Khay hoặc chậu nhỏ, gieo cuốn chiếu</td><td>— Sống ngắn; gieo khay mới mỗi 2–3 tuần</td><td>Miền Bắc gieo mùa thu – đông; miền Nam gieo mùa mưa; miền Trung bài nguồn không nêu</td></tr>
+    <tr><td>Thì là</td><td>Hợp mùa mát</td><td>Chậu đủ sâu, thoát nước tốt, gieo thẳng không bứng cây</td><td>—</td><td>Miền Bắc lên đẹp vào tháng mát mùa đông; bài nguồn không nêu lịch miền Trung, miền Nam</td></tr>
+    <tr><td>Tía tô</td><td>Cần nhiều nắng hơn nhóm chịu bóng</td><td>Chậu đường kính 15–20 cm cho một bụi</td><td>— Hái lá to phía dưới, bấm ngọn khi cây cao</td><td>Miền Bắc lên đẹp vào tháng mát; mùa nóng lá nhỏ và cứng hơn</td></tr>
+    <tr><td>Kinh giới</td><td>Cần nhiều nắng hơn nhóm chịu bóng</td><td>Chậu có lỗ thoát nước; mùa mưa gốc dễ thối</td><td>— Cắt ngọn non thường xuyên</td><td>Bài nguồn không nêu lịch theo miền</td></tr>
+    <tr><td>Rau răm</td><td>Chịu bóng khá tốt, ưa ẩm</td><td>Chung chậu với nhóm ưa ẩm, chịu bóng</td><td>— Cắt ngọn ăn dần</td><td>Bài nguồn không nêu lịch theo miền</td></tr>
+    <tr><td>Diếp cá</td><td>Chịu bóng khá tốt, ưa ẩm</td><td>Chung chậu với nhóm ưa ẩm, chịu bóng</td><td>— Hái lá ăn dần</td><td>Bài nguồn không nêu lịch theo miền</td></tr>
+    <tr><td>Húng lủi</td><td>Chịu bóng khá tốt</td><td>Chậu riêng vì thân ngầm lan nhanh</td><td>— Cắt ngọn non thường xuyên</td><td>Bài nguồn không nêu lịch theo miền</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Cách đọc kết quả</h2>
+<ul>
+  <li><strong>Thời điểm gieo</strong> chỉ ghi tháng hoặc mùa khi bài nguồn có nêu. Chỗ nào ghi “bài nguồn không nêu lịch riêng”, bạn nên theo hướng dẫn thời vụ trên bao bì hạt giống và điều kiện nắng, mưa tại nhà mình, thay vì coi gợi ý mùa chung là lịch cố định.</li>
+  <li><strong>Ngày thu hoạch dự kiến</strong> bằng ngày gieo bạn nhập cộng với khoảng ngày tham khảo của loại rau. Thời gian ngâm ủ hạt trước khi gieo không tính vào khoảng này. Trời lạnh, ít nắng hoặc tưới không đều đều làm rau chậm hơn mốc.</li>
+  <li><strong>Rau thơm cắt ngọn ăn dần</strong> không có một ngày thu hoạch duy nhất. Với húng quế, tía tô, kinh giới, việc quan trọng là bấm ngọn và ngắt nụ hoa ngay khi nhú, để cây tỏa thành bụi và ra lá mới thay vì trổ bông rồi tàn.</li>
+  <li><strong>Mùa mưa</strong> cần lo thoát nước trước khi lo lịch gieo: kê chậu lên gạch, kiểm tra lỗ thoát, khoan tưới tới khi đất se lại. <strong>Mùa nóng</strong> thì chuyển chậu sang nắng sáng, căng lưới mỏng trong tuần nắng gắt và tưới lúc trời mát.</li>
+</ul>
+
+<h2>Bài liên quan</h2>
+<ul>
+  <li><a href="/rau-cho-nguoi-moi/5-loai-rau-de-trong-nhat-cho-nguoi-moi/">5 loại rau dễ trồng nhất cho người mới bắt đầu</a></li>
+  <li><a href="/rau-cho-nguoi-moi/trong-rau-thom-tren-ban-cong/">Trồng rau thơm trên ban công: húng quế, bạc hà, hành lá và ngò rí</a></li>
+  <li><a href="/rau-cho-nguoi-moi/gieo-hat-rau-lan-dau/">Gieo hạt rau lần đầu: ngâm ủ đúng cách, gieo đúng độ sâu, giữ ẩm đều</a></li>
+  <li><a href="/tuoi-nuoc-va-cham-soc/tia-cay-lam-gian-va-thu-hoach-rau-leo/">Tỉa cây, làm giàn và thu hoạch rau leo đúng lúc</a></li>
+  <li><a href="/tuoi-nuoc-va-cham-soc/che-nang-cho-rau-mua-he-bang-luoi-che/">Che nắng cho rau mùa hè bằng lưới che</a></li>
+  <li><a href="/tuoi-nuoc-va-cham-soc/thoat-nuoc-va-che-mua-cho-rau-mua-mua/">Thoát nước và che mưa cho rau mùa mưa</a></li>
+</ul>
+
+<noscript>
+<p><strong>Trình duyệt của bạn đang tắt JavaScript</strong> nên biểu mẫu không tự tra được. Bảng tra nhanh ở trên chứa cùng dữ liệu; bạn cộng khoảng ngày thu hoạch vào ngày gieo dự kiến bằng lịch giấy hoặc lịch điện thoại.</p>
+</noscript>
+
+<script>
+(function () {
+  "use strict";
+
+  var CHUA_CO_VUNG = "Bài nguồn không nêu lịch gieo riêng cho vùng này. Hãy dùng gợi ý theo mùa và nắng chung ở trên, đối chiếu thêm thời vụ trên bao bì hạt giống.";
+  var NAM_RAU_THOM = "Miền Nam không có mùa lạnh rõ rệt nên rau thơm trồng được gần như quanh năm, chỉ xoay theo mùa mưa và mùa khô: mùa mưa kê chậu cao, tránh úng gốc; mùa khô tưới lúc trời mát và che nắng chiều gắt.";
+
+  // Dữ liệu chép từ các bài đã dẫn ở đầu trang; thuTuNgay = [sớm nhất, muộn nhất]
+  // tính từ ngày gieo hoặc trồng, null nghĩa là bài nguồn không nêu mốc ngày.
+  var DU_LIEU = {
+    "rau-muong": {
+      ten: "Rau muống",
+      nang: "Ưa nắng. Rau ăn lá nói chung nên nhận khoảng 4–6 giờ nắng chiếu thẳng mỗi ngày; thiếu nắng cây vống, lá mỏng và nhạt màu.",
+      nangToiThieu: 4,
+      chau: "Chậu sâu 15–20 cm, có lỗ thoát nước.",
+      thuTuNgay: [20, 25],
+      thuGhiChu: "Lứa đầu ăn được sau khoảng 20–25 ngày. Đừng nhổ cả cây: cắt chừa gốc, khoảng 10–12 ngày sau lại cắt đợt mới.",
+      gieoChung: "Gieo hạt trực tiếp hoặc cắm cọng dài chừng 15–20 cm xuống đất ẩm, giữ đất luôn ẩm. Hạt ngâm nước ấm 4–6 giờ, ủ khăn ẩm 1–2 ngày theo bảng ngâm ủ; một nguồn khác ghi ngâm 6–8 giờ, nên lấy dấu hiệu hạt trương, vỏ mềm làm mốc chính.",
+      vung: {
+        bac: "Rau muống trồng được cả mùa hè ở cả ba miền mà ít rủi ro nhất. Gói hạt giống được dẫn trong bài ghi trồng quanh năm; trời rét đậm cây lớn chậm hơn mốc thu hoạch.",
+        trung: "Rau muống trồng được cả mùa hè ở cả ba miền mà ít rủi ro nhất. Bài nguồn không nêu tháng gieo riêng cho miền Trung.",
+        nam: "Rau muống trồng được cả mùa hè ở cả ba miền mà ít rủi ro nhất; gói hạt giống được dẫn trong bài ghi trồng quanh năm. Mùa mưa chú ý thoát nước để chậu không úng."
+      },
+      nguon: "5 loại rau dễ trồng nhất cho người mới bắt đầu; Gieo hạt rau lần đầu"
+    },
+    "rau-den": {
+      ten: "Rau dền",
+      nang: "Chịu nóng, ít sâu. Đặt chậu nơi có nắng, tưới đều mỗi ngày.",
+      nangToiThieu: 4,
+      chau: "Chậu sâu 15 cm.",
+      thuTuNgay: [25, 30],
+      thuGhiChu: "Thu hoạch sau khoảng 25–30 ngày. Dền non ăn mềm; để già thân cứng, lá dai. Gieo lứa mới nối tiếp để ăn cuốn chiếu.",
+      gieoChung: "Hạt rất nhỏ: trộn hạt với ít cát khô hoặc đất mịn, rải đều, chỉ phủ lớp đất mỏng chừng gấp đôi hạt. Hạt ngâm nước ấm 2–4 giờ, ủ khăn ẩm 12–24 giờ theo bảng ngâm ủ.",
+      vung: {
+        bac: "Rau dền trồng được cả mùa hè ở cả ba miền mà ít rủi ro nhất, hợp mùa nắng.",
+        trung: "Rau dền trồng được cả mùa hè ở cả ba miền mà ít rủi ro nhất. Bài nguồn không nêu tháng gieo riêng cho miền Trung.",
+        nam: "Rau dền trồng được cả mùa hè ở cả ba miền mà ít rủi ro nhất, hợp mùa nắng; mùa mưa kê chậu cao cho thoát nước."
+      },
+      nguon: "5 loại rau dễ trồng nhất cho người mới bắt đầu; Gieo hạt rau lần đầu"
+    },
+    "mong-toi": {
+      ten: "Mồng tơi",
+      nang: "Ưa sáng và ưa ẩm, lên tốt nhất vào mùa hè. Cần cọc hoặc dây cho cây leo ngay từ lúc gieo.",
+      nangToiThieu: 4,
+      chau: "Chậu sâu từ 20 cm trở lên, chuẩn bị giàn leo ngay từ đầu.",
+      thuTuNgay: [30, 40],
+      thuGhiChu: "Khoảng gộp từ hai bài: một bài ghi lứa đầu sau khoảng 35–40 ngày, bài về rau leo ghi khoảng 30–40 ngày khi cây cao 25–30 cm. Cắt ngọn sau mỗi đợt, chừa 2–3 mắt lá trên gốc, lứa sau cách nhau khoảng 12–15 ngày.",
+      gieoChung: "Ngâm hạt trong nước ấm trước khi gieo: một bài ghi 6–8 giờ, bảng ngâm ủ ghi 4–6 giờ rồi ủ 1–2 ngày và lưu ý nguồn khác ghi 6–8 giờ. Lấy dấu hiệu hạt trương, vỏ mềm làm mốc. Cây sinh trưởng tốt ở khoảng 25–35°C, dưới khoảng 15°C thì chậm lớn.",
+      vung: {
+        bac: "Ở miền Bắc chỉ gieo mồng tơi từ tháng 3 đến tháng 5 để tránh rét, vì trời lạnh dưới khoảng 15°C cây chậm lớn.",
+        trung: "Bài nguồn không nêu tháng gieo riêng cho miền Trung. Cây ưa nóng ẩm, sinh trưởng tốt ở khoảng 25–35°C, nên tránh gieo vào đợt lạnh kéo dài và ưu tiên mùa ấm, nắng nhiều.",
+        nam: "Bài nguồn ghi mồng tơi lên tốt suốt năm, nhất là mùa hè, nhưng không nêu tháng gieo riêng cho miền Nam. Mùa mưa chú ý thoát nước, đất úng lâu cây vàng lá."
+      },
+      nguon: "5 loại rau dễ trồng nhất cho người mới bắt đầu; Tỉa cây, làm giàn và thu hoạch rau leo đúng lúc; Gieo hạt rau lần đầu"
+    },
+    "cai-ngot": {
+      ten: "Cải ngọt",
+      nang: "Cần nắng sáng, không cần nắng gắt cả ngày. Ban công hướng đông rất hợp; nắng chiều gắt thì đặt chậu chỗ có bóng râm nhẹ buổi chiều. Để đối chứng, cải bẹ xanh cần khoảng 4–5 giờ nắng mỗi ngày.",
+      nangToiThieu: 4,
+      chau: "Chậu sâu 15–20 cm, phủ lưới mỏng ngay từ khi gieo để giảm sâu tơ.",
+      thuTuNgay: [30, 40],
+      thuGhiChu: "Khoảng 30–40 ngày sau gieo, cây cao chừng 20–25 cm là thu hoạch được.",
+      gieoChung: "Gieo thẳng hạt vào chậu, mỗi hốc chừng 3–4 hạt, phủ đất mỏng, tưới buổi sáng và buổi chiều. Hạt họ cải ngâm nước ấm 2–4 giờ, ủ khăn ẩm 12–24 giờ theo bảng ngâm ủ. Cải thích đất ẩm nhưng sợ nhiều nước, tưới quá tay là úng.",
+      vung: {
+        bac: CHUA_CO_VUNG + " Cải ngọt nằm trong nhóm rau lá mỏng, sinh trưởng ngắn, hợp trồng mùa mưa; mùa nắng gắt che lưới mỏng và tránh nắng chiều.",
+        trung: CHUA_CO_VUNG + " Cải ngọt nằm trong nhóm rau hợp trồng mùa mưa; mùa nắng gắt che lưới mỏng và tránh nắng chiều.",
+        nam: CHUA_CO_VUNG + " Cải ngọt nằm trong nhóm rau hợp trồng mùa mưa, nhưng vẫn phải thoát nước tốt để không úng rễ."
+      },
+      nguon: "5 loại rau dễ trồng nhất cho người mới bắt đầu; Thoát nước và che mưa cho rau mùa mưa; Gieo hạt rau lần đầu"
+    },
+    "dau-cove": {
+      ten: "Đậu cove",
+      nang: "Rau ăn quả cần ít nhất 6 giờ nắng đầy đủ mỗi ngày theo hướng dẫn đã dẫn trong bài chọn chậu.",
+      nangToiThieu: 6,
+      chau: "Bài nguồn chưa nêu độ sâu chậu riêng cho đậu cove; cần giàn hoặc cọc cho cây leo.",
+      thuTuNgay: [45, 55],
+      thuGhiChu: "Thu hoạch lứa đầu khoảng 45–55 ngày sau gieo, hái lúc quả còn non, hạt chưa phình. Hái 2–3 lượt mỗi tuần, kéo dài 6–8 tuần.",
+      gieoChung: "Hạt các loại đậu ngâm nước ấm 4–6 giờ, ủ khăn ẩm 1–2 ngày; ngâm lâu quá dễ úng hạt.",
+      vung: { bac: CHUA_CO_VUNG, trung: CHUA_CO_VUNG, nam: CHUA_CO_VUNG },
+      nguon: "Tỉa cây, làm giàn và thu hoạch rau leo đúng lúc; Chọn chậu và thùng xốp trồng rau; Gieo hạt rau lần đầu"
+    },
+    "dau-dua": {
+      ten: "Đậu đũa",
+      nang: "Rau ăn quả cần ít nhất 6 giờ nắng đầy đủ mỗi ngày theo hướng dẫn đã dẫn trong bài chọn chậu.",
+      nangToiThieu: 6,
+      chau: "Bài nguồn chưa nêu độ sâu chậu riêng cho đậu đũa; cần giàn cho cây leo.",
+      thuTuNgay: [50, 60],
+      thuGhiChu: "Thu hoạch lứa đầu khoảng 50–60 ngày sau gieo, hái khi quả còn non, dài khoảng 55–60 cm. Hái đều tay để quả non ra liên tục.",
+      gieoChung: "Hạt các loại đậu ngâm nước ấm 4–6 giờ, ủ khăn ẩm 1–2 ngày; ngâm lâu quá dễ úng hạt.",
+      vung: { bac: CHUA_CO_VUNG, trung: CHUA_CO_VUNG, nam: CHUA_CO_VUNG },
+      nguon: "Tỉa cây, làm giàn và thu hoạch rau leo đúng lúc; Chọn chậu và thùng xốp trồng rau; Gieo hạt rau lần đầu"
+    },
+    "hanh-la": {
+      ten: "Hành lá",
+      nang: "Chịu bóng một phần. Ban công chỉ nhận 2–3 giờ nắng thẳng mỗi ngày thì nên ưu tiên hành lá và rau thơm chịu bóng; đặt chậu nơi có nắng sáng.",
+      nangToiThieu: 2,
+      chau: "Chậu sâu khoảng 10–15 cm là đủ; đất tơi xốp, thoát nước tốt để tránh thối rễ.",
+      thuTuNgay: [20, 25],
+      thuGhiChu: "Trồng từ củ, khoảng 20–25 ngày sau lá cao chừng 25–30 cm là cắt ăn được. Cắt lá chừa gốc để cây ra lá mới, ăn nhiều lứa.",
+      gieoChung: "Trồng từ gốc hành còn rễ giữ lại sau khi dùng, hoặc trồng thẳng từ củ giống; tưới đều mỗi ngày cho đất vừa đủ ẩm, không để nước đọng.",
+      vung: { bac: CHUA_CO_VUNG, trung: CHUA_CO_VUNG, nam: CHUA_CO_VUNG },
+      nguon: "5 loại rau dễ trồng nhất cho người mới bắt đầu; Trồng rau thơm trên ban công"
+    },
+    "hung-que": {
+      ten: "Húng quế",
+      nang: "Cần nhiều nắng hơn nhóm chịu bóng. Hợp mùa nóng miễn đủ nước và ngắt hoa đều; mùa mưa gốc dễ thối nếu đất sũng.",
+      nangToiThieu: null,
+      chau: "Chậu đường kính 15–20 cm cho một bụi, có lỗ thoát nước. Chậu dưới 10 cm khô rất nhanh.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch: cắt ngọn ăn dần, ngắt ngọn lần đầu khi cây có chừng 3–4 cặp lá thật, thấy chồi hoa nhú là bẻ đi ngay.",
+      gieoChung: "Giâm cành mua ngoài chợ: đoạn thân dài 10–15 cm, ngâm ly nước sạch nơi ánh sáng dịu, thay nước mỗi ngày hoặc cách ngày; sau khoảng 1–2 tuần rễ trắng nhú dài vài phân thì chuyển sang chậu đất ẩm.",
+      vung: {
+        bac: "Mùa đông miền Bắc húng quế chịu lạnh kém, lá thâm đen sau vài đêm rét. Giâm sẵn vài cành trong ly nước để trong nhà, hết rét trồng lại.",
+        trung: CHUA_CO_VUNG + " Mùa nóng cây hợp nếu đủ nước; mùa mưa dầm kê chậu cao, dời vào mái che khi mưa kéo dài.",
+        nam: NAM_RAU_THOM
+      },
+      nguon: "Trồng rau thơm trên ban công"
+    },
+    "bac-ha": {
+      ten: "Bạc hà",
+      nang: "Ưa nắng, không chịu úng. Mùa nóng dễ cháy mép lá dưới nắng chiều, nên chuyển chậu sang nắng sáng hoặc căng lưới mỏng tuần nắng gắt.",
+      nangToiThieu: null,
+      chau: "Trồng chậu riêng: thân ngầm lan nhanh, trồng chung sẽ lấn át cây bên cạnh.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch: cắt ngọn ăn dần, giữ lại ít nhất hai phần ba tán lá mỗi lần hái.",
+      gieoChung: "Thân bò lan dưới mặt đất và đâm lên chỗ khác; tách mỗi loại lan mạnh ra một chậu riêng ngay từ đầu.",
+      vung: {
+        bac: CHUA_CO_VUNG,
+        trung: CHUA_CO_VUNG,
+        nam: NAM_RAU_THOM
+      },
+      nguon: "Trồng rau thơm trên ban công; Trồng xen cây đuổi sâu: cúc vạn thọ, bạc hà, tỏi và hành"
+    },
+    "ngo-ri": {
+      ten: "Ngò rí (rau mùi)",
+      nang: "Ưa mát. Gặp nắng nóng kéo dài, cây nhanh vươn ngồng, trổ bông, lá thưa và nhỏ lại.",
+      nangToiThieu: null,
+      chau: "Khay hoặc chậu nhỏ riêng để dễ gieo lại; gieo cuốn chiếu mỗi 2–3 tuần.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch: ngò sống ngắn nên gieo một khay nhỏ sau mỗi 2–3 tuần, lứa trước già thì lứa sau vừa lên.",
+      gieoChung: "Gieo hạt, không giâm cành. Xoa nhẹ hạt cho vỡ đôi rồi ngâm qua đêm cho nảy đều; đừng rải hạt quá dày.",
+      vung: {
+        bac: "Ở miền Bắc gieo ngò rí vào mùa thu – đông dễ lên hơn; tháng mát mùa đông ngò lên đẹp.",
+        trung: "Bài nguồn không nêu lịch gieo ngò rí riêng cho miền Trung. Theo tính ưa mát của cây, hãy chọn đợt thời tiết mát, để chậu hứng nắng buổi sáng và tránh nắng nóng kéo dài.",
+        nam: "Miền Nam có thể gieo ngò rí vào mùa mưa, để chậu nơi chỉ hứng nắng buổi sáng."
+      },
+      nguon: "Trồng rau thơm trên ban công"
+    },
+    "thi-la": {
+      ten: "Thì là",
+      nang: "Hợp mùa mát; mùa nóng cây nhanh trổ ngồng như ngò rí.",
+      nangToiThieu: null,
+      chau: "Chậu đủ sâu và thoát nước tốt; gieo thẳng vào chậu sẽ trồng luôn vì rễ cọc, bứng đi dễ tổn thương.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch; tỉa thưa dần trong chậu gieo thẳng.",
+      gieoChung: "Gieo hạt thẳng vào chậu, không gieo khay rồi chuyển cây.",
+      vung: {
+        bac: "Thì là ưa tháng mát, lên đẹp vào mùa đông miền Bắc.",
+        trung: CHUA_CO_VUNG + " Chọn đợt thời tiết mát và nắng sáng dịu.",
+        nam: CHUA_CO_VUNG + " " + NAM_RAU_THOM
+      },
+      nguon: "Trồng rau thơm trên ban công"
+    },
+    "tia-to": {
+      ten: "Tía tô",
+      nang: "Cần nhiều nắng hơn nhóm chịu bóng. Mùa nóng lá nhỏ và cứng hơn; chuyển chậu sang nắng sáng, phủ trấu mỏng quanh gốc.",
+      nangToiThieu: null,
+      chau: "Chậu đường kính 15–20 cm cho một bụi, có lỗ thoát nước.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch: hái lá to phía dưới để nấu, cây cao lên vẫn bấm ngọn.",
+      gieoChung: "Giâm cành như húng quế: đoạn thân 10–15 cm ngâm nước, rễ trắng nhú sau khoảng 1–2 tuần thì trồng sang chậu đất ẩm.",
+      vung: {
+        bac: "Tía tô ưa tháng mát, lên đẹp vào mùa đông miền Bắc.",
+        trung: CHUA_CO_VUNG,
+        nam: NAM_RAU_THOM
+      },
+      nguon: "Trồng rau thơm trên ban công"
+    },
+    "kinh-gioi": {
+      ten: "Kinh giới",
+      nang: "Cần nhiều nắng hơn nhóm chịu bóng; ghép chung chậu với húng quế vì cùng thích nắng, đất khô ráo thoát nước tốt.",
+      nangToiThieu: null,
+      chau: "Chậu có lỗ thoát nước; mùa mưa dầm gốc kinh giới dễ thối, cần kê cao và tỉa lá cho gió lùa.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch: cắt ngọn non thường xuyên, cây tự tỏa thành bụi.",
+      gieoChung: "Giâm cành ngâm nước như húng quế, hoặc cắm thẳng cành vào đất ẩm, nhất là với kinh giới và rau răm.",
+      vung: { bac: CHUA_CO_VUNG, trung: CHUA_CO_VUNG, nam: NAM_RAU_THOM },
+      nguon: "Trồng rau thơm trên ban công"
+    },
+    "rau-ram": {
+      ten: "Rau răm",
+      nang: "Chịu bóng khá tốt, ưa ẩm, hợp góc râm; ghép chung chậu với diếp cá và lá lốt.",
+      nangToiThieu: null,
+      chau: "Nhóm ưa ẩm, chịu bóng; mùa khô có thể kê chậu trong khay nông có ít nước, thay nước đều để muỗi không đẻ.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch: cắt ngọn ăn dần.",
+      gieoChung: "Giâm cành rất dễ: rau răm ra rễ nhanh hơn húng quế trong khoảng 1–2 tuần ngâm nước, hoặc cắm thẳng vào đất ẩm.",
+      vung: { bac: CHUA_CO_VUNG, trung: CHUA_CO_VUNG, nam: NAM_RAU_THOM },
+      nguon: "Trồng rau thơm trên ban công"
+    },
+    "diep-ca": {
+      ten: "Diếp cá",
+      nang: "Chịu bóng khá tốt, ưa ẩm, hợp góc râm; ghép chung chậu với rau răm và lá lốt.",
+      nangToiThieu: null,
+      chau: "Nhóm ưa ẩm, chịu bóng; mùa khô có thể kê chậu trong khay nông có ít nước, thay nước đều để muỗi không đẻ.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch: hái lá ăn dần.",
+      gieoChung: "Bài nguồn xếp diếp cá vào nhóm ưa ẩm, chịu bóng; không nêu cách nhân giống và mốc ngày riêng cho loại này.",
+      vung: { bac: CHUA_CO_VUNG, trung: CHUA_CO_VUNG, nam: NAM_RAU_THOM },
+      nguon: "Trồng rau thơm trên ban công"
+    },
+    "hung-lui": {
+      ten: "Húng lủi",
+      nang: "Chịu bóng khá tốt, hợp ban công ít nắng.",
+      nangToiThieu: null,
+      chau: "Trồng chậu riêng vì thân ngầm lan nhanh, lấn cây khác như bạc hà.",
+      thuTuNgay: null,
+      thuGhiChu: "Bài nguồn không nêu mốc ngày thu hoạch: cắt ngọn non thường xuyên, cây tự tỏa thành bụi.",
+      gieoChung: "Giâm cành ngâm nước, ra rễ nhanh hơn húng quế trong khoảng 1–2 tuần; đừng ngâm quá ba tuần vì rễ yếu, khó bén đất.",
+      vung: { bac: CHUA_CO_VUNG, trung: CHUA_CO_VUNG, nam: NAM_RAU_THOM },
+      nguon: "Trồng rau thơm trên ban công"
+    }
+  };
+
+  var TEN_VUNG = { bac: "miền Bắc", trung: "miền Trung", nam: "miền Nam" };
+
+  function ctgTraCuu(vung, maRau, ngayGieo, nang) {
+    var rau = DU_LIEU[maRau];
+    if (!rau || !TEN_VUNG[vung]) {
+      return { ok: false, loi: ["Hãy chọn vùng khí hậu và loại rau trong danh sách."] };
+    }
+    var ketQua = {
+      ok: true,
+      tenRau: rau.ten,
+      tenVung: TEN_VUNG[vung],
+      thoiDiem: rau.vung[vung],
+      gieoChung: rau.gieoChung,
+      nang: rau.nang,
+      chau: rau.chau,
+      thuGhiChu: rau.thuGhiChu,
+      nguon: rau.nguon,
+      ngayThu: null,
+      danhGiaNang: null
+    };
+    if (ngayGieo) {
+      var moc = new Date(ngayGieo + "T00:00:00");
+      if (isNaN(moc.getTime())) {
+        return { ok: false, loi: ["Ngày gieo dự kiến chưa hợp lệ."] };
+      }
+      if (rau.thuTuNgay) {
+        var som = new Date(moc.getTime() + rau.thuTuNgay[0] * 86400000);
+        var muon = new Date(moc.getTime() + rau.thuTuNgay[1] * 86400000);
+        ketQua.ngayThu = { som: som, muon: muon, tuNgay: rau.thuTuNgay.slice() };
+      }
+    }
+    if (nang !== "" && nang !== null && nang !== undefined) {
+      var gio = Number(nang);
+      if (!isFinite(gio) || gio < 0 || gio > 14) {
+        return { ok: false, loi: ["Số giờ nắng phải nằm trong khoảng 0 đến 14 giờ mỗi ngày."] };
+      }
+      if (rau.nangToiThieu !== null) {
+        ketQua.danhGiaNang = gio >= rau.nangToiThieu
+          ? "Chỗ đặt chậu có " + String(gio).replace(".", ",") + " giờ nắng thẳng, đạt mốc tối thiểu tham khảo " + rau.nangToiThieu + " giờ cho loại rau này."
+          : "Chỗ đặt chậu chỉ có " + String(gio).replace(".", ",") + " giờ nắng thẳng, dưới mốc tối thiểu tham khảo " + rau.nangToiThieu + " giờ cho loại rau này. Cây vẫn có thể sống nhưng dễ vống, lá mỏng và nhạt màu; hãy dời chậu ra chỗ sáng hơn hoặc đổi sang hành lá, rau thơm chịu bóng.";
+      } else {
+        ketQua.danhGiaNang = "Bài nguồn mô tả nhu cầu nắng của loại rau này theo tính chất (ưa nắng, chịu bóng, ưa mát) chứ không ghi số giờ cụ thể, nên công cụ không chấm đạt hay chưa đạt theo số giờ bạn nhập. Hãy đối chiếu mô tả nắng ở trên với chỗ đặt chậu.";
+      }
+    }
+    return ketQua;
+  }
+
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = { ctgTraCuu: ctgTraCuu, DU_LIEU: DU_LIEU };
+  }
+  if (typeof document === "undefined") { return; }
+
+  var form = document.getElementById("ctg-form");
+  if (!form) { return; }
+  var thongBao = document.getElementById("ctg-thong-bao");
+
+  function dinhDangNgay(ngay) {
+    function hai(so) { return (so < 10 ? "0" : "") + so; }
+    return hai(ngay.getDate()) + "/" + hai(ngay.getMonth() + 1) + "/" + ngay.getFullYear();
+  }
+
+  form.addEventListener("submit", function (suKien) {
+    suKien.preventDefault();
+    var ketQua = ctgTraCuu(
+      document.getElementById("ctg-vung").value,
+      document.getElementById("ctg-rau").value,
+      document.getElementById("ctg-ngay").value,
+      document.getElementById("ctg-nang").value
+    );
+    if (!ketQua.ok) {
+      thongBao.innerHTML = '<div class="ctg-loi"><strong>Chưa tra được:</strong><ul>' +
+        ketQua.loi.map(function (l) { return "<li>" + l + "</li>"; }).join("") + "</ul></div>";
+      return;
+    }
+    var ngayThuHtml = "";
+    if (ketQua.ngayThu) {
+      ngayThuHtml = "<p><strong>Ngày thu hoạch lần đầu dự kiến:</strong> từ " +
+        dinhDangNgay(ketQua.ngayThu.som) + " đến " + dinhDangNgay(ketQua.ngayThu.muon) +
+        " (ngày gieo cộng " + ketQua.ngayThu.tuNgay[0] + "–" + ketQua.ngayThu.tuNgay[1] +
+        " ngày tham khảo, chưa tính thời gian ngâm ủ hạt).</p>";
+    }
+    thongBao.innerHTML =
+      '<div class="ctg-ket-qua"><h2>' + ketQua.tenRau + " ở " + ketQua.tenVung + "</h2>" +
+      "<p><strong>Thời điểm gieo:</strong> " + ketQua.thoiDiem + "</p>" +
+      "<p><strong>Cách bắt đầu:</strong> " + ketQua.gieoChung + "</p>" +
+      "<p><strong>Nắng cần:</strong> " + ketQua.nang + "</p>" +
+      (ketQua.danhGiaNang ? "<p>" + ketQua.danhGiaNang + "</p>" : "") +
+      "<p><strong>Chậu tham khảo:</strong> " + ketQua.chau + "</p>" +
+      "<p><strong>Thu hoạch:</strong> " + ketQua.thuGhiChu + "</p>" +
+      ngayThuHtml +
+      '<p class="ctg-nho">Số liệu lấy từ: ' + ketQua.nguon + ". Kiểm chứng ngày 30/12/2026. Mốc ngày là khoảng tham khảo theo mùa, nắng và cách chăm sóc.</p></div>";
+  });
+})();
+</script>
+</main>
+
+</main>
+<footer>
+<p><a href="../../chinh-sach-bao-mat/">Chính sách bảo mật</a> &middot; <a href="../../mau-nhat-ky-trong-rau/">Mẫu nhật ký trồng rau</a> &middot; <a href="/tac-gia/">Tác giả</a></p>
+<p>Website chia sẻ cách trồng rau sạch tại nhà cho gia đình ở thành phố, chỉ hướng dẫn phương pháp hữu cơ.</p>
+</footer>
+</body>
+</html>
